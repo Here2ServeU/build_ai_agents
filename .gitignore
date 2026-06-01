@@ -1,0 +1,16 @@
+# Secrets — never commit your API key
+.env
+
+# Virtual environment
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Agent-generated files
+agent_memory.json
+research_*.md
+
+# macOS
+.DS_Store

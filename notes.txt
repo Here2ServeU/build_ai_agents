@@ -1,0 +1,3 @@
+I want to become an AI agent engineer and build tools that help people.
+I am learning to build agents from scratch with the Claude API, no frameworks.
+My goal is to ship a real project to the world and share it on my portfolio.
